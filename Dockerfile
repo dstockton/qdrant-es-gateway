@@ -1,4 +1,4 @@
-FROM rust:1.99.1-slim-trixie AS builder
+FROM rust:1.101.0-slim-trixie AS builder
 WORKDIR /app
 COPY Cargo.toml Cargo.lock ./
 COPY src ./src
